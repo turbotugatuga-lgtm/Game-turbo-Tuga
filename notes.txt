@@ -1,0 +1,1 @@
+Coloque seus áudios em Assets/Audio e registre via AudioManager.Register("coin", clip) no Start de alguma cena.

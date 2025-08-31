@@ -1,0 +1,27 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Pp]ackages/com.unity.ide.rider/
+[Pp]ackages/com.unity.ide.visualstudio/
+[Pp]ackages/com.unity.testtools.codecoverage/
+[Pp]rojectSettings/GraphicsSettings.asset
+# Visual Studio
+.vs/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.suo
+*.tmp
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+# OS files
+.DS_Store
+Thumbs.db
